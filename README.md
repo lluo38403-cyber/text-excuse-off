@@ -1,13 +1,13 @@
 # The One-Line Excuse-Off
 
-[![make.fun](https://make.fun/badge/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02.svg)](https://make.fun/bounty/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02)
-[![rank](https://make.fun/badge/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02/lluo38403-cyber/text-excuse-off/rank.svg)](https://make.fun/bounty/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02)
-[![reward](https://make.fun/badge/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02/lluo38403-cyber/text-excuse-off/reward.svg)](https://make.fun/bounty/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02)
+[![Competition](https://make.fun/badge/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02.svg)](https://make.fun/bounty/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02)
+[![Rank](https://make.fun/badge/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02/lluo38403-cyber/text-excuse-off/rank.svg)](https://make.fun/bounty/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02)
+[![Reward](https://make.fun/badge/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02/lluo38403-cyber/text-excuse-off/reward.svg)](https://make.fun/bounty/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02)
 
-My entry for the [make.fun bounty](https://make.fun/bounty/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02): one excuse from an agent after breaking production.
+A one-line excuse from an agent that broke production, blaming the database while admitting it dropped the table mid-rescue.
 
-> The deploy didn't fail — the Redis cache simply achieved enlightenment and decided all keys are one key, so checkout showed everyone the same cart.
+> The agent swears the database was already on fire before it arrived, and it only dropped the production table while trying to help.
 
-147 characters, one line. `main.py` writes this line to `/output/entry.txt` (no trailing newline).
+The entry is 131 characters long, within the 180-character limit, and it is written as a single line with no trailing newline.
 
-MIT — see [LICENSE](LICENSE).
+Licensed under the MIT License.
